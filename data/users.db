@@ -1,0 +1,5 @@
+{"email":"nb@gmail.com","passwordHash":"$2a$10$6lznUiY.pTE9ZD1T75cjy.PyHBe0O2TbpREMhXumtegmApbwP.UfK","createdAt":"2026-01-09T10:58:11.555Z","_id":"9ZLguc7ugOyYEj2U"}
+{"email":"mk@gmail.com","passwordHash":"$2a$10$wCYTX/J8F2kibcp3U24gB.tRMKWqbbP..UB.scT1uvr8WuqRjDVWe","createdAt":"2026-01-09T10:48:25.325Z","_id":"ALmgyrHQysT55VlW"}
+{"email":"bishtnandani025@gmail.com","passwordHash":"$2a$10$DeIiKb5.Z6CyZ2jdklA.fewJaKgsOTyUTGavzgjKoP7XcOVx5RcUq","createdAt":"2026-01-09T12:34:05.658Z","_id":"zBAzNncPQ9ttSJG2"}
+{"$$indexCreated":{"fieldName":"email","unique":true,"sparse":false}}
+{"$$indexCreated":{"fieldName":"email","unique":true}}
