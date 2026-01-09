@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes Editor</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-layer-group"></i>Notes Editor</h1>
+            <button id="logoutBtn" class="hidden"><i class="fas fa-sign-out-alt"></i> Logout</button>
+        </header>
+
+        <main>
+            <!-- Auth Section -->
+            <section id="authSection">
+                <div class="tabs">
+                    <button class="tab-btn active" data-target="loginForm">Login</button>
+                    <button class="tab-btn" data-target="signupForm">Sign Up</button>
+                </div>
+
+                <form id="loginForm" class="auth-form">
+                    <h2>Login</h2>
+                    <div class="form-group">
+                        <label for="loginEmail">Email</label>
+                        <input type="email" id="loginEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" required>
+                    </div>
+                    <button type="submit">Login</button>
+                </form>
+
+                <form id="signupForm" class="auth-form hidden">
+                    <h2>Sign Up</h2>
+                    <div class="form-group">
+                        <label for="signupEmail">Email</label>
+                        <input type="email" id="signupEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupPassword">Password</label>
+                        <input type="password" id="signupPassword" required minlength="8">
+                        <small>Minimum 8 characters</small>
+                    </div>
+                    <button type="submit">Sign Up</button>
+                </form>
+                <div id="authMessage" class="message"></div>
+            </section>
+
+            <!-- Dashboard Section -->
+            <section id="dashboardSection" class="hidden">
+                <div class="controls">
+                    <div class="view-toggles">
+                        <button id="gridViewBtn" class="icon-btn active" title="Grid View"><i class="fas fa-th-large"></i></button>
+                        <button id="listViewBtn" class="icon-btn" title="List View"><i class="fas fa-list"></i></button>
+                    </div>
+                    <button id="createItemBtn" class="primary-btn"><i class="fas fa-plus"></i> New Note</button>
+                </div>
+                
+                <div id="itemsList" class="items-grid">
+                    <!-- Items will be injected here -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modal for Create/Edit -->
+    <div id="itemModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modalTitle">Create Item</h2>
+            <form id="itemForm">
+                <input type="hidden" id="itemId">
+                <div class="form-group">
+                    <label for="itemTitle">Title</label>
+                    <input type="text" id="itemTitle" required maxlength="100">
+                </div>
+                <div class="form-group">
+                    <label for="itemContent">Content</label>
+                    <textarea id="itemContent" rows="5" maxlength="2000"></textarea>
+                </div>
+                <button type="submit" class="primary-btn">Save</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="client.js"></script>
+</body>
+</html>
